@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font:
+    16px/1.5 Arial,
+    sans-serif;
+  color: #212529;
+}
+
+.container {
+  width: min(440px, 100%);
+  margin: 32px auto;
+  padding: 0 12px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+/* Список услуг */
+
+.services {
+  padding: 0;
+  list-style: none;
+}
+
+.services,
+.details {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.services li + li {
+  border-top: 1px solid #dee2e6;
+}
+
+.services a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.services a:hover {
+  background: #f1f3f5;
+}
+
+strong {
+  white-space: nowrap;
+}
+
+/* Страница деталей */
+
+.back {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #245c9e;
+}
+
+.details {
+  padding: 18px;
+}
+
+.details p {
+  margin-bottom: 0;
+}
+
+/* Индикатор загрузки */
+
+.spinner {
+  display: grid;
+  place-items: center;
+  min-height: 56px;
+}
+
+.spinner img {
+  width: 48px;
+  height: 48px;
+  object-fit: none;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Сообщение об ошибке */
+
+.error-view {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  color: #841c26;
+  background: #f8d7da;
+  border: 1px solid #f5c2c7;
+  border-radius: 4px;
+}
+
+.error-view button {
+  padding: 7px 12px;
+  font: inherit;
+  color: white;
+  background: #343a40;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
